@@ -4,9 +4,9 @@ Another short guide on how to install docker on a raspberrypi 4, running amule o
 
 Take this guide as a list of notes and not a comprehensive guide; maybe we we'll reach this form but not now.
 
->HW: Raspberry Pi 4 Model B Rev 1.1 - 4GB 
->OS: Raspbian GNU/Linux 13 (trixie) 
->KERNEL: Linux raspberrypi 6.18.70-v8+
+HW: Raspberry Pi 4 Model B Rev 1.1 - 4GB. 
+OS: Raspbian GNU/Linux 13 (trixie). 
+KERNEL: Linux raspberrypi 6.18.70-v8+. 
 
 # Install Docker Engine on Debian (root user)
 Reference: https://docs.docker.com/engine/install/debian/
