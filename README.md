@@ -12,11 +12,11 @@ KERNEL: Linux raspberrypi 6.18.70-v8+
 Reference: https://docs.docker.com/engine/install/debian/
 
 Remove conflicting packages: 
-
+```
 sudo apt remove $(dpkg --get-selections docker.io docker-compose docker-doc docker-buildx podman-docker containerd runc | cut -f1)
-
+```
 Add docker repository: 
-
+```
 # Add Docker's official GPG key:
 sudo apt update
 sudo apt install ca-certificates curl
@@ -37,7 +37,7 @@ EOF
 sudo apt update
 sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 sudo systemctl start docker
-
+```
 Verify the installation: 
 sudo docker run hello-world
 
