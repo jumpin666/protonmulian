@@ -8,7 +8,7 @@ HW: Raspberry Pi 4 Model B Rev 1.1 - 4GB
 OS: Raspbian GNU/Linux 13 (trixie) 
 KERNEL: Linux raspberrypi 6.18.70-v8+
 
-# Install Docker Engine on Debian
+# Install Docker Engine on Debian (root user)
 Reference: https://docs.docker.com/engine/install/debian/
 
 Remove conflicting packages: 
@@ -39,8 +39,13 @@ sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin dock
 sudo systemctl start docker
 ```
 Verify the installation: 
+```
 sudo docker run hello-world
-
+```
 If any error were thrown, use this script instead: 
+```
+ curl -fsSL https://get.docker.com -o get-docker.sh
+ sudo sh get-docker.sh
+```
 curl -fsSL https://get.docker.com -o get-docker.sh
 sudo sh get-docker.sh
